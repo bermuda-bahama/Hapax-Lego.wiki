@@ -19,6 +19,8 @@ Oh, hi there.
 
 #### Heading 4
 
+[File:[image1.PNG](https://github.com/bermuda-bahama/Hapax-Lego/blob/main/image1.PNG)]
+
 ##### Heading 5
 
 Welcome to the Hapax-Lego wiki!
