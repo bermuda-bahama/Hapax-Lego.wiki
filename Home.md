@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Heading-2)
+2. [My topic subtitle](#my-topic-subtitle)
+
 # Heading 1
 
 Here is my text.
@@ -9,6 +13,7 @@ Here is my text.
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ## Heading 2
+Oh, hi there.
 
 ### Heading 3
 
