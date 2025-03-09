@@ -19,3 +19,5 @@ Here is my text.
 Welcome to the Hapax-Lego wiki!
 
 You'll have a great time, I promise.
+
+[email me here](mailto:bobby.de.bermuda@gmail.com)
