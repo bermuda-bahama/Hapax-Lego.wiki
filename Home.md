@@ -26,3 +26,9 @@ Welcome to the Hapax-Lego wiki!
 You'll have a great time, I promise.
 
 [email me here](mailto:bobby.de.bermuda@gmail.com)
+
+<div align="left">
+        <a href="https://www.youtube.com/watch?v=vSedPT3xKLo">
+                 <img src="https://img.youtube.com/vi/vSedPT3xKLo/0.jpg" style-"width:100%;">
+        </a>
+</div>
