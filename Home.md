@@ -1,6 +1,6 @@
 # Table of Contents
 1. [My Topic Title](#Heading-2)
-2. [My topic subtitle](#my-topic-subtitle)
+2. [My topic subtitle](#Heading-5)
 
 # Heading 1
 
