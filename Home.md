@@ -27,6 +27,8 @@ Welcome to the Hapax-Lego wiki!
 
 You'll have a great time, I promise.
 
+<img src="https://github.com/bermuda-bahama/Hapax-Lego/blob/main/image1.PNG" width="200">
+
 [email me here](mailto:bobby.de.bermuda@gmail.com)
 
 <div align="left">
