@@ -1,0 +1,39 @@
+I've come across a hypothesis from multiple sources now, which aims to explain how grammatical gender may have originated in language, and it tracks pretty well in my opinion. It goes as follows:
+
+First of all, I'm not talking about gender as marked in pronouns because those have real life gendered referents. I think in the case of pronouns, it's pretty obvious why we mark gender. It's to help with disambiguation. It's handy in providing additional information about a person who most often isn't physically present at the time of speaking. This is why most languages with gendered pronouns tend to gender them only in the third person. It's very rare for 'you' or 'I' to be marked as masculine or feminine, since not only is it self-evident, but also clear who I am as the speaker, and who you are as the listener. If I tell you however, the gossip that Bob and Mary got married, and she cheated on him on their wedding night, you already know who cheated on whom without having to ask for further clarification. We can move on with the story. Third person pronoun gender marking is an intellectual aid to help us keep track of multiple characters in an ongoing narrative in our head.
+
+What the hypothesis is referring to is gender for nouns with referents which aren't gendered in real life. Why is the word for cup masculine in Spanish? Why is the word for love feminine in German? Seems pretty stupid and arbitrary coming at it from Modern English. Neither of those things have visible genitalia. The truth is that humans love patterns and we love grouping things into neat little boxes, slash, categories. While masculine, feminine, and neuter are the basic categories in European languages, there are actually many many more genders across other languages. There are languages in Africa with dozens of genders each. There's a gender for round-shaped things, one for long things, one for big things, and another for small things, etc. etc.
+
+In this case, gender really just means 'type' or 'kind'. You can think of the word 'genre' from French, which comes from the same source as our word 'gender'. Genre is used to mean type or category for things such as movies or music. Gender essentially means the same thing, except it's less broad and more specific. At least in colloquial speech.
+
+There's evidence that Proto-Indo-European, the ancestor language of most of the European and many of the Southwestern Asian languages had only two genders: animate and inanimate. Animate gender was assigned to things which were alive and moved around. They had a spirit. Namely humans, animals, and gods. Inanimate gender was for everything else that stayed put in one place, or even if it did move, it didn't seem to have a conscious soul. Things like rocks, manmade buildings or water. Plants were very likely included in this inanimate gender.
+
+It was only sometime later that there came to be three genders in Proto-Indo-European. After the animate gender split into two. That's where the hypothesis comes in:
+
+It's actually pretty simple, but let's say that the language had a proper name for a woman, let's arbitrarily say 'Maria', that happened to end in an -a, as it does, just by chance. And then they also had another popular name just for women, Anna, which also happened to end in an -a. Because we humans love our neat little patterns, speakers of the language may have started to add an -a ending to any adjectives and articles which referred to either a Maria or an Anna.
+
+Now remember this is a time way before writing or before any sort of concept of standardized grammar rules. You had to sort out all of language inside your head. Pretty soon, in order to keep up with the pattern, which they now reinterpreted as an actual grammatical rule, they may have even added an -a ending to other names for women which may have never ended in -a in the first place. The more people start doing, the more correct it sounds, and the more it reinforces itself, being repeated by others for fear they themselves might sound wrong.
+
+For an example of how this might play out, let's say that the word for milk was something like 'milka'. Well, it ends in an -a, so it must be feminine, right? So next time I want to say that the milk is rotten, I might just add an -a ending to the adjective for rotten as well, and even the definite article for good measure. Thus you end up with something like, "Don't drink thea milka, it's rottena."
+
+Pretty soon, little by little, people start treating all words which happen to end in an -a as feminine. It doesn't matter if that word refers to a girl, a boy, or a table. It's become grammar. It's non-negotiable if you want to sound correct. Grammatical gender has been divorced from biological gender at this point. This is most likely how Proto-Indo-European ended up with three genders. Animate gender split into masculine and feminine, while the inanimate category became neuter upon a new reanalysis.
+
+Of course, another maxim just as true as the one that says that humans love their patterns is the one that says that humans are messy and imperfect creatures. Words change their shapes all the time and that means that in our sample language, words which originally may have ended in an -a might no longer end in an -a due to a plethora of reasons having to do with economy of speech, etc. But these words nevertheless would have kept their feminine gender in spite of losing their feminine shape, just by convention.
+
+This is the bane of every English-speaking learner of Spanish. Their teacher tells them that there's a neat little rule such as, masculine nouns end in -o, feminine ones end in -a, but that's only a general tendency, not a hard rule. For example, the word for hand in Spanish is 'mano', but it's feminine.
+
+"La mano pequeña" (the small hand).
+
+The word for day is 'día', but it's masculine.
+
+"El día entero" (the whole day).
+
+The word for water is feminine, meaning it takes feminine adjectives, but for other complicated reasons, you must use the masculine definite article.
+
+Thus, the lukewarm water is "el agua tibia".
+
+And remember how those African languages have a gender for long things and a gender for round things? Well the truth is that some round things are long gendered, and some long skinny things, such as the word for snake, may be round gendered.
+
+It should also be kept in mind that very often grammatical gender trumps biological gender. Basically, language tends to care more about the shape of a word dictating which category it belongs to than it does about the meaning of a word in the real world. Which means sometimes you'll end up with referents with grammatically mismatched genders. For example, while the German word for man is "Der Mann" (masculine), and the German word for woman is "Die Frau" (feminine), and while the German word for boy is "Der Junge" (masculine), the German word for girl is 'Mädchen', but it's not feminine or masculine, it's neuter, "das Mädchen." This is because the ending -chen of 'Mädchen' comes from an ancient word which itself would have been neuter. Therefore, all words ending in -chen, automatically get a neuter gender regardless of who they may refer to.
+
+I've been using the example of word endings, but the perceived shape of a word can dictated by word beginnings or even the middle components of a word as well. Also, the hypothesis has at least one variation in which masculine and feminine genders may have snuck into the grammar via personal pronouns instead of proper names, but at least it reaches the same overall conclusion. Language is messy because humans are messy. Also because language is a true democracy. Language is never planned out carefully by a committee. It's emergent. It is built up by a large community of different people only subconsciously working together. So we should expect a few kinks here and there.
